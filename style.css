@@ -251,3 +251,31 @@ img { max-width: 100%; height: auto; display: block; }
 .legal h2 { font-size: 1.15rem; margin: 2rem 0 0.6rem; }
 .legal h2:first-child { margin-top: 0; }
 .legal address { font-style: normal; }
+
+/* Home page banner: full-width background picture behind the headline block */
+body { overflow-x: clip; }
+.hero.banner {
+  position: relative;
+  isolation: isolate;
+  border-bottom: 0;
+  --text: #f4f2ec;
+  --muted: #cdd2da;
+  --accent: #6fdccf;
+  --accent-contrast: #0c1114;
+  --line: rgba(255, 255, 255, 0.22);
+  color: var(--text);
+}
+.hero.banner::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  background:
+    linear-gradient(90deg, rgba(9, 11, 15, 0.93) 0%, rgba(9, 11, 15, 0.8) 42%, rgba(9, 11, 15, 0.38) 100%),
+    url("images/hero-banner.jpg") center / cover no-repeat #0b0d11;
+}
+
