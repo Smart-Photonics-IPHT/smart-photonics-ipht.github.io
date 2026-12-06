@@ -299,3 +299,14 @@ body { overflow-x: clip; }
   -webkit-mask: var(--icon) center / contain no-repeat;
   mask: var(--icon) center / contain no-repeat;
 }
+
+/* News in two columns on wide screens */
+@media (min-width: 900px) {
+  .news-list {
+    max-width: none;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 3rem;
+    align-items: start;
+  }
+  .news-item:nth-child(2) { border-top: 0; padding-top: 0; }
+}
