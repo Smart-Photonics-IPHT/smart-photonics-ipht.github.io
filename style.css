@@ -319,3 +319,7 @@ body { overflow-x: clip; }
 .awards li p:last-child { margin: 0; }
 .awards-earlier { max-width: 48rem; margin: 1.5rem 0 0; font-size: 0.95rem; color: var(--muted); }
 @media (max-width: 520px) { .awards li { grid-template-columns: 1fr; gap: 0.2rem; } }
+
+/* Group logo next to the name in the header */
+.brand { display: inline-flex; align-items: center; gap: 0.6rem; }
+.brand img { width: auto; height: 2.1rem; }
