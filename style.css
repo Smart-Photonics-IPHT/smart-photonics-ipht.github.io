@@ -326,9 +326,9 @@ body { overflow-x: clip; }
 
 /* Page head with a picture on the right (research page) */
 .page-head.with-fig { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 3rem; align-items: center; }
-.head-fig { margin: 0; max-width: 22rem; justify-self: end; }
+.head-fig { margin: 0; max-width: 17.5rem; justify-self: end; }
 .head-fig img { border-radius: 0.9rem; }
 @media (max-width: 720px) {
   .page-head.with-fig { grid-template-columns: 1fr; gap: 2rem; }
-  .head-fig { max-width: 16rem; justify-self: start; }
+  .head-fig { max-width: 13rem; justify-self: start; }
 }
